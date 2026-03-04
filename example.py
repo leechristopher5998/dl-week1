@@ -5,4 +5,4 @@ def square(x):
     return x * x
 
 for n in numbers:
-    print(f"{}")
+    print(f"{name}에서 {n}의 제곱은 {square(n)}입니다.")
