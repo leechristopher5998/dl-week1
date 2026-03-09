@@ -21,5 +21,8 @@ head = "Python"
 tail = " is fun"
 print(head + tail)
 
-print(head * 2)    
+print(head * 2)
+print("=" * 5)
+
+a = "Now is better than never"    
 
