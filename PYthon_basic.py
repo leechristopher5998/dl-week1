@@ -339,4 +339,10 @@ print(ord('0'))
 
 # 객체 x가 가진 맴버 변수와 맴버 함수 보여주기
 print(dir([1, 2, 3]))
-print(dir({'1':'a'})))
+print(dir({'1':'a'}))
+print(dir(1))
+
+print(int('3'))
+print(str(3))
+
+
