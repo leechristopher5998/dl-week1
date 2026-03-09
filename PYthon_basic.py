@@ -99,5 +99,12 @@ print(d[3][-1])
 print(d[0:3])
 
 print(a+b)
-print(b[0]) + " hi~ ^^;")
-# print
+print(b[0] + " hi~ ^^;")
+# print(b[0] + " hi~ ^^;") # 오류 발생
+
+#리스트 수정
+a[2] = 99
+print(a)
+
+a[1:2] = ['a','b','c']
+
