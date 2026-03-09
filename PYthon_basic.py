@@ -380,3 +380,5 @@ print(list(range(5, 10 ,2)))
 
 for i in range(5, 29 ,3):
     print(i)
+# 패키지, 모듈 사용
+# Request('http://www.sunmoon.ac.kr')   # 오류 발생
