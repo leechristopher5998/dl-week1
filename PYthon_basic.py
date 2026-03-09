@@ -372,4 +372,11 @@ print(pow(2, 4))
 c = input("값을 입력해주세요:") 
 print(c)
 
-# 입력 받은 숫자에 해당되는 범위의 값을 
+# 입력 받은 숫자에 해당되는 범위의 값을 반환
+print(range(5))
+print(list(range(5)))
+print(list(range(5, 10)))
+print(list(range(5, 10 ,2)))
+
+for i in range(5, 29 ,3):
+    print(i)
