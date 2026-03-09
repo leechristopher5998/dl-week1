@@ -302,4 +302,10 @@ while i < 5:
         x = 0 
         for i in args:
             x += i
+        return x
+    
+# 함수 호출
+a = 5
+b = 3
+print(sum1(a, b))
         
