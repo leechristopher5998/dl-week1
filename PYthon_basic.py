@@ -58,5 +58,5 @@ print(d.lstrip())
 print(d.rstrip())
 print(d.strip())
 
-    
+a = "Pitchon" 
 
