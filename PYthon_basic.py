@@ -91,7 +91,7 @@ b= ['Life', 'is', 'too', 'short']
 c = [1, 2, 'Life', 'is']
 d = [1, 2, [3 , 4], ['Life', 'is']]
 
-#리스트 인덱싱
+# 리스트 인덱싱
 print(d[0])
 print(d[2])
 print(d[3][-1])
@@ -102,7 +102,7 @@ print(a+b)
 print(b[0] + " hi~ ^^;")
 # print(b[0] + " hi~ ^^;") # 오류 발생
 
-#리스트 수정
+# 리스트 수정
 a[2] = 99
 print(a)
 
@@ -112,4 +112,13 @@ print(a)
 a[-1] = ['d','e','f']
 print(a)
 
+# 삭제
+del a[-1]
+print(a)
+
+# 원소 추가
+a.append(5)
+print(a)
+
+# 원소 정렬
 
