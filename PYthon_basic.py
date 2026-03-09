@@ -296,9 +296,10 @@ while i < 5:
     #함수 정의
     def sum1(a, b):
       x = a + b
-    return x
+      return x
     
     def sum2(*args):
         x = 0 
         for i in args:
             x += i
+        
