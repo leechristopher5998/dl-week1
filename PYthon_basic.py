@@ -389,4 +389,6 @@ urllib.request.Request('http://www.sunmoon.ac.kr')
 import pandas
 pandas.DataFrame()
 
-from datetime A combination of a date and a time. Attributes: ()
+from datetime import datetime
+datatime.now()
+
