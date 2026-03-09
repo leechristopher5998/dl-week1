@@ -171,3 +171,27 @@ t2 * 10
 # 딕셔너리 만들기
 
 dic = {'name':'Hong', 'phone':'010-1234-5678', 'birth':'0814'}
+
+# 원소 추가
+dic[1] = 'a'
+print(dic)
+
+dic['pet'] = 'dog'
+print(dic)
+
+# 원소 삭제
+del dic[1]
+print(dic)
+
+# 원소의 value 구하기
+print(dic['phone'])
+print(dic['name'])
+
+# key의 리스트 만들기
+print(dic.keys())
+print(list(dic.keys()))
+
+for key in dic.keys():
+    print(dic[key])
+    
+    
