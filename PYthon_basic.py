@@ -286,3 +286,19 @@ for score in [90, 25, 67, 45, 93]:
         print("%d번 학생은 합격입니다." % number)
     else:
         print("%d번 학생은 불합격입니다." % number)
+        
+# while 문
+i = 0
+while i < 5:
+    i += 1
+    print('*' * i)
+    
+    #함수 정의
+    def sum1(a, b):
+      x = a + b
+    return x
+    
+    def sum2(*args):
+        x = 0 
+        for i in args:
+            x += i
