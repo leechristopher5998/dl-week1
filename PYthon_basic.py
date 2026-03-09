@@ -50,6 +50,8 @@ b = ","
 c = b.join('Abcd')
 print(c)
 
+print(a.upper())
+print(a.lower())
 
-    
+d.    
 
