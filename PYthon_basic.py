@@ -121,4 +121,14 @@ a.append(5)
 print(a)
 
 # 원소 정렬
+b.sort()
+print(a)
 
+# 원소 순서 뒤집기
+a = [3, 4, 1, 9]
+a.reverse()
+print(a)
+
+# 원소 삽입
+a.insert(0, 99)
+print(a)
