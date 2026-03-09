@@ -79,5 +79,4 @@ print(a.replace("difficult", "funny"))
 print(a)
 
 # 문자열 나누기
-a = "Python is fun"
-print(a.split())
+print
