@@ -79,4 +79,4 @@ print(a.replace("difficult", "funny"))
 print(a)
 
 # 문자열 나누기
-print
+print(a.split())
