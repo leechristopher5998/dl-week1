@@ -53,5 +53,5 @@ print(c)
 print(a.upper())
 print(a.lower())
 
-d.    
+d = ""    
 
